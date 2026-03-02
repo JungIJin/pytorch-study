@@ -1,1 +1,2 @@
-# pytorch-study
+# PyTorch Study
+Learning PyTorch from basics.
